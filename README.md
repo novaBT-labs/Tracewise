@@ -2,8 +2,8 @@
 
 ![Tracewise banner](./images/tracewise-banner.png)
 
-Tracewise is an open-source observability platform for AI agents. It is built on
-[Laminar](https://github.com/lmnr-ai/lmnr) (Apache-2.0); see [NOTICE](./NOTICE).
+Tracewise is an open-source observability platform for AI agents,
+licensed under Apache-2.0. See [LICENSE](./LICENSE.md) and [NOTICE](./NOTICE).
 
 - **Tracing**: OpenTelemetry-native. Automatically traces Vercel AI SDK, Browser Use, Stagehand, LangChain, OpenAI, Anthropic, Gemini, and more.
 - **Signals**: describe agent behavior to watch for in plain English (e.g. "agent is stuck in a loop") and get notified when it happens.
